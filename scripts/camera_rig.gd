@@ -63,7 +63,7 @@ func _unhandled_input(event):
 
 			yaw -= delta.x * orbit_sensitivity
 
-            # Use += for pitch to match the camera ray's Y-axis orientation.
+			# Use += for pitch to match the camera ray's Y-axis orientation.
 			pitch += delta.y * orbit_sensitivity
 
 			pitch = clamp(
